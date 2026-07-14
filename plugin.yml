@@ -1,0 +1,19 @@
+name: DadaClans
+version: 1.0.0
+main: it.dadasmp.clans.DadaClansPlugin
+api-version: '1.20'
+author: DadaSMP
+description: Clan con GUI, ruoli, permessi, conto clan e tasse automatiche.
+softdepend: [Vault]
+commands:
+  clan:
+    description: Gestisce clan, inviti, GUI, banca, tasse e ruoli.
+    usage: /clan
+    aliases: [cklland, clans, ckl]
+permissions:
+  dadaclans.use:
+    description: Permette di usare i clan.
+    default: true
+  dadaclans.admin:
+    description: Permette reload e comandi admin.
+    default: op
